@@ -80,16 +80,6 @@ Responsive User Interface
 
 ---
 
-## 🚀 Future Improvements
-
-- Add backend integration and REST API support
-- Implement authentication system
-- Add event booking functionality
-- Improve accessibility and performance
-- Deploy full-stack version with database support
-
----
-
 ## 📦 Installation
 
 ```bash
@@ -100,3 +90,10 @@ cd conference_event
 npm install
 
 npm start
+```
+
+---
+
+Project Status
+
+Actively maintained and continuously improved as part of frontend engineering practice.
